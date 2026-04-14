@@ -4,8 +4,8 @@
 Brag Board is a collaborative platform designed to help teams celebrate achievements, share accomplishments, and build a positive work culture. This project showcases modern web development practices with a full-stack architecture.
 
 ## 👨‍💻 Developer
-**Amarjeet Kumar**
-- GitHub: [@Amarjeetkumart](https://github.com/Amarjeetkumart)
+**KASURI ROHITH**
+- GitHub: [@kasurirohith](https://github.com/Kasurirohith)
 - Role: Full Stack Developer
 - Team: Team 5
 
@@ -50,7 +50,7 @@ Brag_Board_Team5/
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/springboardmentor4545/Brag_Board_Team5.git
+
 cd Brag_Board_Team5
 ```
 
@@ -85,4 +85,4 @@ For questions or feedback, please reach out through GitHub issues.
 
 ---
 
-**Built with ❤️ by Amarjeet Kumar | Team 5 | Springboard Mentor Program**
+**Built with ❤️ by kasuri rohith | Team 5 | Springboard Mentor Program**
