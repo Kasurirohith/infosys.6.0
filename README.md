@@ -1,65 +1,151 @@
-# infosys.6.0
-🎉 Brag Board - Team 5
-📋 Project Overview
-Brag Board is a collaborative platform designed to help teams celebrate achievements, share accomplishments, and build a positive work culture. This project showcases modern web development practices with a full-stack architecture.
+# 🎉 Brag Board - Team 5
 
-👨‍💻 Developer
-kasuri rohith
+A collaborative platform designed to help teams celebrate achievements, share accomplishments, and build a positive work culture.
 
-GitHub: @kasurirohith
-Role: Full Stack Developer
-Team: Team 5
-🚀 Features
-User authentication and authorization
-Create and share achievement posts
-Interactive dashboard
-Real-time updates
-Responsive design for all devices
-🛠️ Tech Stack
-Frontend
-HTML5
-CSS3
-JavaScript
-Modern UI/UX design
-Backend
-Node.js
-Express.js
-RESTful API architecture
-Database
-MongoDB / PostgreSQL
-📁 Project Structure
+This project demonstrates modern full-stack web development using Node.js, Express, MongoDB/PostgreSQL, HTML, CSS, and JavaScript.
+
+---
+
+## 👨‍💻 Developer
+
+**Kasuri Rohith**
+
+- **Role:** Full Stack Developer
+- **Team:** Team 5
+- **GitHub:** https://github.com/kasurirohith
+
+---
+
+## 🚀 Features
+
+- ✅ User Authentication & Authorization
+- ✅ Create Achievement Posts
+- ✅ Share Team Accomplishments
+- ✅ Interactive Dashboard
+- ✅ Real-Time Updates
+- ✅ Responsive Design
+- ✅ Modern UI/UX
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+- REST API
+
+### Database
+- MongoDB / PostgreSQL
+
+---
+
+## 📁 Project Structure
+
+```text
 Brag_Board_Team5/
-├── frontend/          # Frontend application
-├── backend/           # Backend API
-├── README.md          # Project documentation
-└── package.json       # Dependencies
-🔧 Installation & Setup
-Prerequisites
-Node.js (v14 or higher)
-npm or yarn
-Git
-Clone the Repository
+│
+├── frontend/
+│   └── Frontend Application
+│
+├── backend/
+│   └── Backend API
+│
+├── package.json
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or Yarn
+- Git
+
+### Clone Repository
+
+```bash
 git clone https://github.com/springboardmentor4545/Brag_Board_Team5.git
-cd Brag_Board_Team5
-Frontend Setup
-cd frontend
+```
+
+---
+
+## ▶️ Frontend Setup
+
+```bash
+cd Brag_Board_Team5/frontend
 npm install
 npm start
-Backend Setup
-cd backend
+```
+
+---
+
+## ▶️ Backend Setup
+
+```bash
+cd Brag_Board_Team5/backend
 npm install
 npm run dev
-📱 Usage
-Register a new account or login
-Create your first brag post
-Browse and celebrate team achievements
-Engage with your team's accomplishments
-🤝 Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
+```
 
-📄 License
-This project is part of the Springboard Mentor program.
+---
 
-📞 Contact
-For questions or feedback, please reach out through GitHub issues.
+## 📱 Usage
 
+1. Register a new account.
+2. Login.
+3. Create your first Brag Post.
+4. Share achievements.
+5. Celebrate your team's accomplishments.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is part of the **Infosys Springboard Mentor Program**.
+
+---
+
+## 📞 Contact
+
+For questions or feedback, please create an issue in this repository.
+
+---
+
+### ⭐ If you found this project helpful, don't forget to Star the repository!
